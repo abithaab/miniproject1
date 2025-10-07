@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Campus Network Survey Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef3f8;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 60%;
+      background: white;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #004080;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #004080;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0073e6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>University Campus Network Survey Form</h2>
+    <form>
+      <label for="name">Student Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="roll">Roll Number:</label>
+      <input type="text" id="roll" name="roll" placeholder="Enter your roll number" required>
+
+      <label for="dept">Department:</label>
+      <input type="text" id="dept" name="dept" placeholder="Enter your department" required>
+
+      <label for="wifi">How often do you use campus Wi-Fi?</label>
+      <select id="wifi" name="wifi">
+        <option>Daily</option>
+        <option>Weekly</option>
+        <option>Rarely</option>
+        <option>Never</option>
+      </select>
+
+      <label>Rate the Wi-Fi speed:</label>
+      <input type="radio" name="speed" value="Excellent"> Excellent
+      <input type="radio" name="speed" value="Good"> Good
+      <input type="radio" name="speed" value="Average"> Average
+      <input type="radio" name="speed" value="Poor"> Poor
+
+      <label for="feedback">Suggestions / Feedback:</label>
+      <textarea id="feedback" rows="4" placeholder="Write your comments here..."></textarea>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </div>
+</body>
+</html>
